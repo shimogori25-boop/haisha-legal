@@ -1,0 +1,15 @@
+body { margin: 0; background: #fff; color: #1d2228; font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", sans-serif; line-height: 1.85; overflow-wrap: anywhere; }
+header, main, footer { width: min(100% - 2rem, 46rem); margin-inline: auto; }
+header { padding-block: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+a { color: #0b57a4; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+main { padding-block: 1rem 3rem; }
+h1 { font-size: clamp(1.5rem, 6vw, 2rem); line-height: 1.4; margin-top: 0; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #c5ccd3; padding: .5rem .6rem; text-align: left; vertical-align: top; font-size: .95rem; }
+.lead { font-size: 1.1rem; }
+.date, footer { color: #59626b; font-size: .9rem; }
+footer { padding-block: 1rem 2rem; }
+li { margin-block: .5rem; }
